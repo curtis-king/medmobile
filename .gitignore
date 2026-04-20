@@ -23,3 +23,8 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 /medmobile
+!/medmobile
+medmobile/node_modules/
+medmobile/.expo/
+medmobile/dist/
+medmobile/web-build/

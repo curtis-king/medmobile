@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "MEDCONNECT",
+    "slug": "medconnect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/medconnect_4.png",
+    "scheme": "medconnect",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0D9488",
+        "foregroundImage": "./assets/images/medconnect_4.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/medconnect_4.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/medconnect_4.png",
+          "imageWidth": 250,
+          "resizeMode": "contain",
+          "backgroundColor": "#0D9488"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/medconnect_4.png",
+          "color": "#0D9488",
+          "sounds": []
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
